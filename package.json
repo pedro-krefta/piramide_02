@@ -1,0 +1,21 @@
+{
+  "name": "corre_prova1_3b",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "jest",
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@babel/preset-env": "^7.29.0",
+    "jest": "^30.3.0",
+    "readline-sync": "^1.4.10",
+    "vite": "^8.0.0"
+  }
+}
